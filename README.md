@@ -1,4 +1,4 @@
-# E-Suara — Frontend Laravel Blade
+<!-- # E-Suara — Frontend Laravel Blade
 
 Paket ini berisi mockup frontend untuk website pemilihan ketua ekstrakurikuler.
 
@@ -40,4 +40,4 @@ Belum ada autentikasi, database, atau penyimpanan suara. Jangan gunakan untuk pe
 
 
 ## Identitas IT Club
-Logo yang kamu kirim sudah disimpan sebagai `public/images/it-club-logo.webp` dan dipakai pada navbar serta footer. Tema warna disesuaikan dengan logo: hitam, kuning, teal, merah, dan ungu.
+Logo yang kamu kirim sudah disimpan sebagai `public/images/it-club-logo.webp` dan dipakai pada navbar serta footer. Tema warna disesuaikan dengan logo: hitam, kuning, teal, merah, dan ungu. -->
