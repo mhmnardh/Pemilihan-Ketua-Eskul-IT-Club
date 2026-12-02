@@ -1,3 +1,4 @@
+
 <?php
 
 use App\Http\Middleware\EnsureAdmin;
@@ -14,6 +15,11 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+
+        // Trust Railway reverse proxy
+        $middleware->trustProxies(at: '*');
+
+        // Middleware aliases
         $middleware->alias([
             'admin' => EnsureAdmin::class,
             'voter' => EnsureVoter::class,
